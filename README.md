@@ -1,0 +1,92 @@
+# oracle-skills-marketing
+
+Pacote público de skills do Oracle otimizado para instalação direta no agentes.chat, Codex, Claude Code e Antigravity.
+
+- Total de skills: **83**
+- Cada pasta de skill é autocontida (inclui `SKILL.md` com nome legível, scripts, referências, perfis e assets).
+
+## Skills incluídas
+
+- **last30days** (marketing/analista-de-tendencias): `marketing/analista-de-tendencias/last30days`
+- **ab-testing-marketing** (marketing/corey-haines): `marketing/corey-haines/ab-testing`
+- **ad-creative-marketing** (marketing/corey-haines): `marketing/corey-haines/ad-creative`
+- **ads** (marketing/corey-haines): `marketing/corey-haines/ads`
+- **ai-seo** (marketing/corey-haines): `marketing/corey-haines/ai-seo`
+- **analytics** (marketing/corey-haines): `marketing/corey-haines/analytics`
+- **aso-marketing** (marketing/corey-haines): `marketing/corey-haines/aso`
+- **attribution** (marketing/corey-haines): `marketing/corey-haines/attribution`
+- **churn-prevention-marketing** (marketing/corey-haines): `marketing/corey-haines/churn-prevention`
+- **co-marketing** (marketing/corey-haines): `marketing/corey-haines/co-marketing`
+- **cold-email** (marketing/corey-haines): `marketing/corey-haines/cold-email`
+- **community-marketing-marketing** (marketing/corey-haines): `marketing/corey-haines/community-marketing`
+- **competitor-profiling** (marketing/corey-haines): `marketing/corey-haines/competitor-profiling`
+- **competitors** (marketing/corey-haines): `marketing/corey-haines/competitors`
+- **content-strategy-marketing** (marketing/corey-haines): `marketing/corey-haines/content-strategy`
+- **copy-editing-marketing** (marketing/corey-haines): `marketing/corey-haines/copy-editing`
+- **copywriting-marketing** (marketing/corey-haines): `marketing/corey-haines/copywriting`
+- **cro-marketing** (marketing/corey-haines): `marketing/corey-haines/cro`
+- **customer-research** (marketing/corey-haines): `marketing/corey-haines/customer-research`
+- **directory-submissions** (marketing/corey-haines): `marketing/corey-haines/directory-submissions`
+- **emails-marketing** (marketing/corey-haines): `marketing/corey-haines/emails`
+- **events** (marketing/corey-haines): `marketing/corey-haines/events`
+- **free-tools** (marketing/corey-haines): `marketing/corey-haines/free-tools`
+- **image** (marketing/corey-haines): `marketing/corey-haines/image`
+- **influencer-marketing-marketing** (marketing/corey-haines): `marketing/corey-haines/influencer-marketing`
+- **launch-marketing** (marketing/corey-haines): `marketing/corey-haines/launch`
+- **lead-magnets-marketing** (marketing/corey-haines): `marketing/corey-haines/lead-magnets`
+- **marketing-council** (marketing/corey-haines): `marketing/corey-haines/marketing-council`
+- **marketing-ideas** (marketing/corey-haines): `marketing/corey-haines/marketing-ideas`
+- **marketing-loops** (marketing/corey-haines): `marketing/corey-haines/marketing-loops`
+- **marketing-plan** (marketing/corey-haines): `marketing/corey-haines/marketing-plan`
+- **marketing-psychology** (marketing/corey-haines): `marketing/corey-haines/marketing-psychology`
+- **offers-marketing** (marketing/corey-haines): `marketing/corey-haines/offers`
+- **onboarding-marketing** (marketing/corey-haines): `marketing/corey-haines/onboarding`
+- **paywalls-marketing** (marketing/corey-haines): `marketing/corey-haines/paywalls`
+- **popups** (marketing/corey-haines): `marketing/corey-haines/popups`
+- **pricing-marketing** (marketing/corey-haines): `marketing/corey-haines/pricing`
+- **product-marketing** (marketing/corey-haines): `marketing/corey-haines/product-marketing`
+- **programmatic-seo** (marketing/corey-haines): `marketing/corey-haines/programmatic-seo`
+- **prospecting-marketing** (marketing/corey-haines): `marketing/corey-haines/prospecting`
+- **public-relations** (marketing/corey-haines): `marketing/corey-haines/public-relations`
+- **referrals-marketing** (marketing/corey-haines): `marketing/corey-haines/referrals`
+- **revops-marketing** (marketing/corey-haines): `marketing/corey-haines/revops`
+- **sales-enablement-marketing** (marketing/corey-haines): `marketing/corey-haines/sales-enablement`
+- **schema** (marketing/corey-haines): `marketing/corey-haines/schema`
+- **seo-audit** (marketing/corey-haines): `marketing/corey-haines/seo-audit`
+- **signup-marketing** (marketing/corey-haines): `marketing/corey-haines/signup`
+- **site-architecture** (marketing/corey-haines): `marketing/corey-haines/site-architecture`
+- **sms** (marketing/corey-haines): `marketing/corey-haines/sms`
+- **social-marketing** (marketing/corey-haines): `marketing/corey-haines/social`
+- **video-marketing** (marketing/corey-haines): `marketing/corey-haines/video`
+- **slides** (marketing/designer-de-apresentacoes): `marketing/designer-de-apresentacoes/slides`
+- **frontend-slides** (marketing/designer-de-apresentacoes): `marketing/designer-de-apresentacoes/slides/plugins/frontend-slides/skills/frontend-slides`
+- **aso-estrategista-de-marca** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/aso`
+- **b2b-brand-marketing** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/b2b-brand-marketing`
+- **brand-architecture** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-architecture`
+- **brand-audit** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-audit`
+- **brand-context** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-context`
+- **brand-guidelines** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-guidelines`
+- **brand-identity** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-identity`
+- **brand-launch** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-launch`
+- **brand-manifesto** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-manifesto`
+- **brand-measurement** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-measurement`
+- **brand-messaging** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-messaging`
+- **brand-naming** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-naming`
+- **brand-packaging** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-packaging`
+- **brand-partnerships** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-partnerships`
+- **brand-positioning** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-positioning`
+- **brand-story** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-story`
+- **brand-strategy** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-strategy`
+- **brand-voice** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/brand-voice`
+- **competitor-branding** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/competitor-branding`
+- **d2c-marketing** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/d2c-marketing`
+- **email-marketing** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/email-marketing`
+- **google-ads** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/google-ads`
+- **influencer-marketing-estrategista-de-marca** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/influencer-marketing`
+- **meta-ads** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/meta-ads`
+- **personal-brand** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/personal-brand`
+- **rebranding** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/rebranding`
+- **target-audience** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/target-audience`
+- **ugc-strategy** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/ugc-strategy`
+- **whatsapp-marketing** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/whatsapp-marketing`
+- **personal-branding** (marketing/rory-vaden): `marketing/rory-vaden/personal-branding`
