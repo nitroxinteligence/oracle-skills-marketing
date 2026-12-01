@@ -7,8 +7,6 @@ metadata:
   oracle_display_name: "Frontend Slides"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
-
 # Frontend Slides
 
 Create zero-dependency, animation-rich HTML presentations that run entirely in the browser.

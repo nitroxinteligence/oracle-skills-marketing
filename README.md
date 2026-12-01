@@ -2,12 +2,14 @@
 
 Pacote público de skills do Oracle otimizado para instalação direta no agentes.chat, Codex, Claude Code e Antigravity.
 
-- Total de skills: **83**
+- Total de skills: **86**
 - Cada pasta de skill é autocontida (inclui `SKILL.md` com nome legível, scripts, referências, perfis e assets).
 
 ## Skills incluídas
 
+- **andre-cia** (copywriting/andre-cia): `copywriting/andre-cia/andre-cia`
 - **last30days** (marketing/analista-de-tendencias): `marketing/analista-de-tendencias/last30days`
+- **copywriter** (marketing/copywriter): `marketing/copywriter/copywriter`
 - **ab-testing-marketing** (marketing/corey-haines): `marketing/corey-haines/ab-testing`
 - **ad-creative-marketing** (marketing/corey-haines): `marketing/corey-haines/ad-creative`
 - **ads** (marketing/corey-haines): `marketing/corey-haines/ads`
@@ -89,4 +91,5 @@ Pacote público de skills do Oracle otimizado para instalação direta no agente
 - **target-audience** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/target-audience`
 - **ugc-strategy** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/ugc-strategy`
 - **whatsapp-marketing** (marketing/estrategista-de-marca): `marketing/estrategista-de-marca/whatsapp-marketing`
+- **pagina-de-vendas** (marketing/pagina-de-vendas): `marketing/pagina-de-vendas/pagina-de-vendas`
 - **personal-branding** (marketing/rory-vaden): `marketing/rory-vaden/personal-branding`
